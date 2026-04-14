@@ -1,0 +1,23 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Python files
+__pycache__/
+
+
+# Ignore data files (optional)
+*.csv
+
+
+# Ignore Power BI temp files
+*.pbix.autosave
+
+# Ignore logs
+*.log
+
+# Ignore node modules (if using JS)
+node_modules/
+
+# Ignore environment files
+.env
